@@ -1,0 +1,15 @@
+﻿ID,Prueba,Esperado,Observado,Estado
+responsive-320,Sin desbordamiento de página con resultados,True,True,Aprobada
+responsive-768,Sin desbordamiento de página con resultados,True,True,Aprobada
+responsive-1440,Sin desbordamiento de página con resultados,True,True,Aprobada
+limite-mensaje,Mensaje de límite visible,True,True,Aprobada
+csv-mixto,27 filas y seis alertas en sesión mixta,"(27, 6)","(27, 6)",Aprobada
+select,Select sin etiqueta detectado,1,1,Aprobada
+label-vacia,Etiqueta envolvente vacía detectada,1,1,Aprobada
+label-valida,Select etiquetado,0,0,Aprobada
+longitud,Rechazo de más de 200.000 caracteres,0,0,Aprobada
+script-inerte,Código de entrada no ejecutado,True,True,Aprobada
+red,Sin solicitudes HTTP externas observadas,0,0,Aprobada
+csv-seguro,Neutralización de fórmula en nombre,True,True,Aprobada
+teclado,Primer foco en enlace de salto,True,True,Aprobada
+js,Errores JavaScript durante ensayos,0,0,Aprobada

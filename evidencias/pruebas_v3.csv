@@ -1,0 +1,15 @@
+﻿ID,Prueba,Esperado,Observado,Estado
+texto,Rechazo de texto plano,0,0,Aprobada
+idioma,Idioma inválido detectado,1,1,Aprobada
+enlace-oculto,Texto oculto no basta para nombre,1,1,Aprobada
+label-imagen,Imagen con alt en etiqueta,0,0,Aprobada
+reglas-nuevas,Tres alertas nuevas,3,3,Aprobada
+filtro-alta,Solo botón sin nombre,1,1,Aprobada
+filtro-media,Marco e identificador duplicado,2,2,Aprobada
+reglas-nuevas-ok,Cero alertas en caso corregido ampliado,0,0,Aprobada
+identificadores,IDs distintos y 18 filas,"({'E2', 'E1'}, 18)","({'E2', 'E1'}, 18)",Aprobada
+persistencia-sin-html,No almacena HTML fuente,True,True,Aprobada
+persistencia-recarga,Recupera escenario guardado,1,1,Aprobada
+persistencia-borrado,Elimina resultados guardados,0,0,Aprobada
+js-v3,Sin errores JS en toda la prueba,0,0,Aprobada
+red-v3,Sin solicitudes externas en toda la prueba,0,0,Aprobada

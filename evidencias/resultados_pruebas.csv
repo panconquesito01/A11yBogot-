@@ -1,0 +1,13 @@
+﻿ID,Prueba,Esperado,Observado,Estado
+bad-1,"bad, repetición 1",6,6,Aprobada
+bad-2,"bad, repetición 2",6,6,Aprobada
+bad-3,"bad, repetición 3",6,6,Aprobada
+limite-bad,Límite de escenarios,3,3,Aprobada
+good-1,"good, repetición 1",0,0,Aprobada
+good-2,"good, repetición 2",0,0,Aprobada
+good-3,"good, repetición 3",0,0,Aprobada
+limite-good,Límite de escenarios,3,3,Aprobada
+csv,Filas de datos exportadas,27,27,Aprobada
+reset,Escenarios después de reiniciar,0,0,Aprobada
+vacio,Rechazo de entradas vacías,0,0,Aprobada
+movil,Ancho del documento no excede pantalla,True,True,Aprobada

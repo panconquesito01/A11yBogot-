@@ -1,0 +1,43 @@
+bad-1 | bad, repetición 1 | 6 | 6 | Aprobada
+bad-2 | bad, repetición 2 | 6 | 6 | Aprobada
+bad-3 | bad, repetición 3 | 6 | 6 | Aprobada
+limite-bad | Límite de escenarios | 3 | 3 | Aprobada
+good-1 | good, repetición 1 | 0 | 0 | Aprobada
+good-2 | good, repetición 2 | 0 | 0 | Aprobada
+good-3 | good, repetición 3 | 0 | 0 | Aprobada
+limite-good | Límite de escenarios | 3 | 3 | Aprobada
+csv | Filas de datos exportadas | 27 | 27 | Aprobada
+reset | Escenarios después de reiniciar | 0 | 0 | Aprobada
+vacio | Rechazo de entradas vacías | 0 | 0 | Aprobada
+movil | Ancho del documento no excede pantalla | True | True | Aprobada
+responsive-320 | Sin desbordamiento de página con resultados | True | True | Aprobada
+responsive-768 | Sin desbordamiento de página con resultados | True | True | Aprobada
+responsive-1440 | Sin desbordamiento de página con resultados | True | True | Aprobada
+limite-mensaje | Mensaje de límite visible | True | True | Aprobada
+csv-mixto | 27 filas y seis alertas en sesión mixta | (27, 6) | (27, 6) | Aprobada
+select | Select sin etiqueta detectado | 1 | 1 | Aprobada
+label-vacia | Etiqueta envolvente vacía detectada | 1 | 1 | Aprobada
+label-valida | Select etiquetado | 0 | 0 | Aprobada
+longitud | Rechazo de más de 200.000 caracteres | 0 | 0 | Aprobada
+script-inerte | Código de entrada no ejecutado | True | True | Aprobada
+red | Sin solicitudes HTTP externas observadas | 0 | 0 | Aprobada
+csv-seguro | Neutralización de fórmula en nombre | True | True | Aprobada
+teclado | Primer foco en enlace de salto | True | True | Aprobada
+js | Errores JavaScript durante ensayos | 0 | 0 | Aprobada
+texto | Rechazo de texto plano | 0 | 0 | Aprobada
+idioma | Idioma inválido detectado | 1 | 1 | Aprobada
+enlace-oculto | Texto oculto no basta para nombre | 1 | 1 | Aprobada
+label-imagen | Imagen con alt en etiqueta | 0 | 0 | Aprobada
+reglas-nuevas | Tres alertas nuevas | 3 | 3 | Aprobada
+filtro-alta | Solo botón sin nombre | 1 | 1 | Aprobada
+filtro-media | Marco e identificador duplicado | 2 | 2 | Aprobada
+reglas-nuevas-ok | Cero alertas en caso corregido ampliado | 0 | 0 | Aprobada
+identificadores | IDs distintos y 18 filas | ({'E2', 'E1'}, 18) | ({'E2', 'E1'}, 18) | Aprobada
+persistencia-sin-html | No almacena HTML fuente | True | True | Aprobada
+persistencia-recarga | Recupera escenario guardado | 1 | 1 | Aprobada
+persistencia-borrado | Elimina resultados guardados | 0 | 0 | Aprobada
+js-v3 | Sin errores JS en toda la prueba | 0 | 0 | Aprobada
+red-v3 | Sin solicitudes externas en toda la prueba | 0 | 0 | Aprobada
+Principal: 12/12; complementaria: 14/14
+Almacenamiento: doble de prueba en memoria
+Ampliación: 14/14
